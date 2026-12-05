@@ -1,7 +1,7 @@
 # Shikshak Java ☕
 
 **Learn Java step by step, before you start DSA.**
-50 practice questions, each taught in 4 levels, with a built-in code runner, an auto-grader and an optional AI tutor.
+100 practice questions, each taught in 4 levels, with a built-in code runner, an auto-grader and an optional AI tutor.
 
 🔗 **Live demo:** [shikshak-java.onrender.com](https://shikshak-java.onrender.com/)
 > Hosted on a free tier, so the first load after idle time can take ~30 seconds to wake up.
